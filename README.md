@@ -81,3 +81,50 @@ The original supplied exports are retained in `src/assets/figma/`. The composite
 - `components/` reusable UI, `sections/` page sections, `data/` content
 - `hooks/`: usePageAnimations, useMarquee, useClickSound, useDismiss
 - `styles/`: `global.scss` only imports; partials are in `base/`, `components/`, `sections/`
+
+
+## Live Demo
+
+**Live Website:** https://uzofin-landing.vercel.app/
+
+**GitHub Repository:** https://github.com/KartikThakre/uzofin-landing
+
+## Project Overview
+
+UzOFin is a modern landing page for AI-powered banking, payment, payout, and merchant onboarding solutions.
+
+The website is developed using React.js with a reusable component-based architecture, SCSS styling, and GSAP animations, following the provided Figma design reference.
+
+## Key Features
+
+- Responsive layouts for desktop, tablet, and mobile.
+- Reusable React functional components and hooks.
+- Figma-provided visual assets and illustrations.
+- GSAP-powered entrance and scroll animations.
+- Interactive navigation and dropdown menus.
+- Hover effects and smooth transitions.
+- Optional sound effects with a mute control.
+- Reduced-motion accessibility support.
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates the production build |
+| `npm run preview` | Previews the production build |
+
+## Browser Compatibility
+
+The implementation targets modern versions of:
+
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Apple Safari
+
+Final browser-specific testing should be completed before production release.
+
+## Submission
+
+This project was developed as part of the Senior Frontend Engineer interview assignment using the provided Figma design and prototype.
