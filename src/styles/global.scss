@@ -1,0 +1,13 @@
+// Central SCSS entry point that imports global, component, and section style modules.
+@use './base/global';
+@use './components/navbar';
+@use './components/preloader';
+@use './components/sound-toggle';
+@use './components/button';
+@use './sections/footer';
+@use './sections/final-cta';
+@use './sections/hero';
+@use './sections/financial-suite';
+@use './sections/api';
+@use './sections/why';
+ @use './sections/industry-standard';

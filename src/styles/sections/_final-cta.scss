@@ -1,0 +1,61 @@
+// Final conversion heading, gradient text, abstract artwork, and CTA positioning.
+
+.final-cta h2 {
+  font-size: clamp(48px, 6vw, 82px);
+  margin: 0 0 44px;
+  position: relative;
+  z-index: 1;
+  width: min(962px, 100% - 48px);
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  line-height: 1;
+
+  @media (max-width: 640px) {
+    font-size: 48px;
+    letter-spacing: -1.5px;
+    margin-bottom: 32px;
+  }
+}
+
+.final-cta h2 {
+  letter-spacing: 2px;
+  text-align: center;
+
+  @media (min-width: 901px) {
+    margin-bottom: 80px;
+    transform: translateY(-38px);
+  }
+}
+
+.final-cta h2 .gradient-text {
+  background: linear-gradient(100deg, #9872ff 0%, #e23df2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 500;
+}
+
+.final-cta::before {
+
+  @media (min-width: 901px) {
+    position: absolute;
+    z-index: 0;
+    top: -68px;
+    left: calc(50% - 492px);
+    width: min(100%, 720px);
+    aspect-ratio: 870/404;
+    background: url("../assets/figma/Abstract.webp") center/100% 100% no-repeat;
+    content: "";
+    mix-blend-mode: screen;
+    pointer-events: none;
+  }
+}
+
+.final-cta .hero-actions {
+
+  @media (min-width: 901px) {
+    position: relative;
+    z-index: 1;
+    transform: translateY(-44px);
+  }
+}

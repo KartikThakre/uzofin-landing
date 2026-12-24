@@ -1,0 +1,350 @@
+// Navbar layout, desktop and mobile links, dropdown panels, and brand logo styles.
+
+.navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(16px);
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  width: 100%;
+}
+
+.navbar {
+  height: 100px;
+  margin-bottom: -100px;
+  padding: 20px clamp(24px, 8.43vw, 146px);
+  background: rgba(3, 3, 3, 0.5019607843);
+
+  @media (max-width: 640px) {
+    height: 72px;
+    margin-bottom: -72px;
+    padding: 12px 20px;
+  }
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-inner {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+
+  @media (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  color: #fff;
+  width: 114px;
+  height: 41.21px;
+  flex: 0 0 auto;
+
+  @media (max-width: 640px) {
+    font-size: 24px;
+  }
+}
+
+.brand {
+  font-size: initial;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.brand-orb {
+  color: #48b9e8;
+  text-shadow: 0 0 14px #5b67ff;
+}
+
+.brand small {
+  font-size: 8px;
+  font-weight: 400;
+  letter-spacing: 1.1px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  width: 442px;
+  height: 26px;
+
+  @media (max-width: 900px) {
+    margin-left: 0;
+    gap: 20px;
+  }
+
+  @media (max-width: 640px) {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    padding: 24px 22px 28px;
+    background: #0c0912;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1254901961);
+    flex-direction: column;
+    align-items: stretch;
+    width: auto;
+    height: auto;
+  }
+}
+
+.nav-links {
+  gap: 32px;
+  margin-left: 0;
+
+  @media (max-width: 640px) {
+    gap: 22px;
+  }
+
+  @media (min-width: 641px) and (max-width: 900px) {
+    width: auto;
+    gap: 20px;
+  }
+}
+
+.nav-links > a,
+.nav-dropdown > button {
+  color: #c7c5cc;
+  transition: color 0.2s;
+}
+
+.nav-links > a,
+.nav-dropdown > button {
+  font-size: 16px;
+
+  @media (max-width: 640px) {
+    font-size: 15px;
+  }
+}
+
+.nav-links > a:hover,
+.nav-dropdown > button:hover {
+  color: #fff;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown > button {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: none;
+  border: 0;
+  cursor: pointer;
+
+  @media (max-width: 640px) {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.dropdown-panel {
+  position: absolute;
+  top: 30px;
+  left: -18px;
+  min-width: 180px;
+  padding: 12px;
+  background: #15121d;
+  border: 1px solid #383044;
+  border-radius: 12px;
+  display: grid;
+  gap: 12px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
+
+  @media (max-width: 640px) {
+    position: static;
+    margin-top: 12px;
+  }
+}
+
+.dropdown-panel a {
+  font-size: 13px;
+  color: #c7c5cc;
+}
+
+.menu-toggle,
+.mobile-cta {
+  display: none;
+}
+
+.final-cta {
+  min-height: 440px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  background: #050507 url("../assets/figma/Abstract.webp") center/min(100%, 873px) auto no-repeat;
+
+  @media (max-width: 640px) {
+    min-height: 350px;
+    padding: 70px 18px;
+  }
+
+  @media (min-width: 901px) {
+    padding: 60px 24px;
+    background-color: #000;
+    background-image: none;
+    overflow: visible;
+    isolation: isolate;
+  }
+}
+
+.brand--footer {
+  font-size: 48px;
+  width: 188px;
+  height: 69.3px;
+
+  @media (max-width: 640px) {
+    font-size: 42px;
+  }
+}
+
+.brand--footer small {
+  font-size: 11px;
+}
+
+.menu-toggle {
+
+  @media (max-width: 640px) {
+    display: block;
+    background: none;
+    border: 0;
+    color: #fff;
+    padding: 6px;
+  }
+}
+
+.desktop-cta {
+
+  @media (max-width: 640px) {
+    display: none;
+  }
+}
+
+.nav-links--open {
+
+  @media (max-width: 640px) {
+    display: flex;
+  }
+}
+
+.mobile-cta {
+
+  @media (max-width: 640px) {
+    display: block;
+  }
+}
+
+.mobile-cta .button {
+
+  @media (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.navbar--released {
+  position: absolute;
+}
+
+.nav-links > a[aria-current=page] {
+  color: #fff;
+  font-weight: 500;
+}
+
+.nav-dropdown__icon {
+  display: block;
+  width: 14px;
+  height: 8px;
+  flex: 0 0 auto;
+  filter: brightness(0) invert(0.77);
+  object-fit: fill;
+  opacity: 0.8;
+  transition: filter 180ms ease, opacity 180ms ease, transform 180ms ease;
+}
+
+.nav-dropdown > button[aria-expanded=true] {
+  color: #fff;
+}
+
+.nav-dropdown > button:hover .nav-dropdown__icon {
+  filter: brightness(0) invert(1);
+  opacity: 1;
+  transform: rotate(180deg);
+}
+
+.brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+// Switch navigation links for a hamburger menu on tablet and mobile screens.
+@media (max-width: 1024px) {
+  .menu-toggle {
+    display: block;
+    padding: 6px;
+    border: 0;
+    background: none;
+    color: #fff;
+  }
+
+  .desktop-cta {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding: 24px 22px 28px;
+    background: #0c0912;
+    border-bottom: 1px solid #ffffff20;
+  }
+
+  .nav-links.nav-links--open {
+    display: flex;
+  }
+
+  .nav-dropdown > button {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .dropdown-panel {
+    position: static;
+    margin-top: 12px;
+  }
+
+  .mobile-cta {
+    display: block;
+
+    .button {
+      width: 100%;
+    }
+  }
+}

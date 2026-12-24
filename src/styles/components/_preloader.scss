@@ -1,0 +1,53 @@
+// Full-screen branded preloader and its animated loading line.
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-content: center;
+  gap: 22px;
+  background: #050507;
+  animation: preloader-out 0.35s ease 0.25s forwards;
+}
+
+.preloader-mark {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -2px;
+  text-align: center;
+}
+
+.preloader-mark span {
+  color: #55c9e8;
+}
+
+.preloader-line {
+  width: 150px;
+  height: 2px;
+  overflow: hidden;
+  background: #292333;
+}
+
+.preloader-line::after {
+  content: "";
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(90deg, #25c8e7, #a54cff);
+  animation: loading-line 0.45s ease-in-out infinite alternate;
+}
+
+@keyframes loading-line {
+  to {
+    transform: translateX(125%);
+  }
+}
+
+@keyframes preloader-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}

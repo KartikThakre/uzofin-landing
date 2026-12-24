@@ -1,0 +1,90 @@
+// API callout background, centered content, gradient heading, and launch button.
+
+.api-section {
+  min-height: 470px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  background: #050507 url("../assets/figma/StartBuilding_001_BG.png") center/cover no-repeat;
+
+  @media (max-width: 640px) {
+    min-height: 340px;
+  }
+
+  @media (min-width: 641px) {
+    min-height: clamp(470px, 35.5vw, 616px);
+  }
+}
+
+.api-content {
+  position: relative;
+  text-align: center;
+  padding: 55px 20px;
+  z-index: 2;
+
+  @media (max-width: 640px) {
+    z-index: 2;
+  }
+
+  @media (min-width: 901px) {
+    position: relative;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: -110px;
+    transform: translateX(clamp(0px, 0.8vw, 14px));
+  }
+}
+
+.api-content h2 {
+  font-size: clamp(36px, 4.4vw, 68px);
+  font-weight: 400;
+  letter-spacing: -2px;
+  margin: 0 0 13px;
+
+  @media (max-width: 640px) {
+    font-size: 38px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+  }
+
+  @media (min-width: 901px) {
+    font-size: clamp(36px, 4.72vw, 68px);
+    letter-spacing: 0;
+  }
+}
+
+.api-content p {
+  font-size: 17px;
+  color: #b9b9c0;
+  margin: 0 0 28px;
+
+  @media (max-width: 640px) {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+.api-section__button {
+  min-height: 38px;
+  padding-inline: 16px;
+  border: 1px solid #8e13ce;
+  background: linear-gradient(110deg, #9d00ed 0%, #4f0094 53%, #100018 100%);
+  animation: api-button-glow 2.1s ease-in-out infinite;
+}
+
+.api-section__button svg {
+  transition: transform 240ms ease;
+}
+
+.api-section__button:hover svg,
+.api-section__button:focus-visible svg {
+  transform: translateX(4px);
+}
+
+.api-content .gradient-text {
+  background: linear-gradient(100deg, #9872ff 0%, #e23df2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
